@@ -1,0 +1,20 @@
+{
+    "timestamp": "20261130174447",
+    "holdout_size": 2000,
+    "min_f1": 0.8,
+    "raw": {
+        "f1": 0.8764,
+        "accuracy": 0.8765,
+        "roc_auc": 0.9358,
+        "brier": 0.1
+    },
+    "calibrated": {
+        "f1": 0.8771,
+        "accuracy": 0.877,
+        "roc_auc": 0.9358,
+        "brier": 0.0932
+    },
+    "passed_gate": true,
+    "previous_champion": "20261012212154",
+    "promoted": false
+}
